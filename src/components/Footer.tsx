@@ -20,12 +20,6 @@ const Footer = () => {
           />
         </div>
 
-        <div className="mb-3">
-          <a href="https://sobre.studio131.com.br" className={btnClass}>
-            CONHEÇA A AGÊNCIA STUDIO 131
-          </a>
-        </div>
-
         <div className="grid grid-cols-2 gap-3 mb-3">
           <a href="https://fotos.studio131.com.br/" className={btnClass}>
             131 FOTOS
@@ -33,13 +27,7 @@ const Footer = () => {
           <a href="https://campanhas.studio131.com.br" className={btnClass}>
             CAMPANHAS
           </a>
-          <a href="https://ajornadaimersao.studio131.com.br/" className={btnClass}>
-            <span className="flex flex-col items-center">
-              <span>THE JOURNEY</span>
-              <span className="text-[10px] tracking-[0.15em] text-white/30 mt-0.5">FRENTE EDUCACIONAL</span>
-            </span>
-          </a>
-          <button onClick={scrollToTop} className={btnClass}>
+          <button onClick={scrollToTop} className={`${btnClass} col-span-2`}>
             VOLTAR AO TOPO
           </button>
         </div>
